@@ -38,9 +38,15 @@ The aim of this project is to strengthen my understanding of:
 ---
 
 ## 📊 Outcomes
- **Hands-on ML Workflow** – Gained practical experience in the complete machine learning pipeline from raw data to predictions.  
- **Model Performance Comparison** – Evaluated multiple algorithms and selected the most accurate & reliable model for predictions.  
- **Data Preprocessing Skills** – Improved ability to handle missing values, encode categorical features, and normalize datasets.  
- **Exploratory Data Analysis** – Developed better insights into data trends, correlations, and feature importance.  
- **Predictive Modeling Knowledge** – Strengthened understanding of regression and classification models.  
- **Result-Driven Approach** – Learned to interpret evaluation metrics like **Accuracy**, **R² Score**, and **Mean Squared Error** for better decision-making.  
+ **Hands-on ML Workflow** –
+      Gained practical experience in the complete machine learning pipeline from raw data to predictions.  
+ **Model Performance Comparison** – 
+      Evaluated multiple algorithms and selected the most accurate & reliable model for predictions.  
+ **Data Preprocessing Skills** – 
+      Improved ability to handle missing values, encode categorical features, and normalize datasets.  
+ **Exploratory Data Analysis** – 
+      Developed better insights into data trends, correlations, and feature importance.  
+ **Predictive Modeling Knowledge** –
+      Strengthened understanding of regression and classification models.  
+ **Result-Driven Approach** – 
+      Learned to interpret evaluation metrics like **Accuracy**, **R² Score**, and **Mean Squared Error** for better decision-making.  
